@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PSTS Genap Susulan</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">PESAT</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navRes">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navRes">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link disabled" href="#">Disabled Menu</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Layanan</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Web Design</a></li>
+                            <li><a class="dropdown-item" href="#">SEO</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Produk</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Aplikasi</a></li>
+                            <li><a class="dropdown-item" href="#">Template</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Cari sesuatu...">
+                    <button class="btn btn-outline-light" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero d-flex align-items-center text-center text-white">
+        <div class="container" data-aos="zoom-in" data-aos-duration="1000">
+            <h1 class="display-4 fw-bold">Selamat Datang di Website Kami</h1>
+            <p class="lead">Mempelajari HTML, CSS, dan framework dengan cara yang menyenangkan.</p>
+            <button class="btn btn-primary btn-lg mt-3 px-5 shadow-lg btn-animasi">Mulai Belajar</button>
+        </div>
+    </header>
+
+    <section class="container my-5 py-5 overflow-hidden">
+        <div class="row align-items-center">
+            <div class="col-md-6" data-aos="fade-right" data-aos-duration="1000">
+                <div class="img-wrapper shadow-lg rounded-3">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded-3" alt="Dev">
+                </div>
+            </div>
+            <div class="col-md-6 ps-md-5 mt-4 mt-md-0" data-aos="fade-left" data-aos-duration="1000">
+                <h2>Materi Unggulan <span class="badge bg-danger p-2" 
+                      data-bs-toggle="popover" title="Info Popover" 
+                      data-bs-content="Ini adalah penjelasan singkat dari popover saat badge di klik!"
+                      style="cursor:pointer">Baru</span></h2>
+                <p class="text-muted mt-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita vel optio reiciendis eum, necessitatibus quo.</p>
+                <button class="btn btn-dark px-4 shadow-sm btn-animasi">Baca Selengkapnya</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-5 pb-5">
+        <div class="row">
+            <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-duration="1000">
+                <h3 class="fw-bold">FAQ (Pertanyaan Umum)</h3>
+                <p>Temukan jawaban dari pertanyaan yang sering ditanyakan di bawah ini.</p>
+                <button class="btn btn-success mb-4 shadow btn-animasi">Hubungi Tim Kami</button>
+                
+                <div class="accordion accordion-flush border rounded shadow-sm" id="faqWeb">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#f1">Pertanyaan Pertama?</button>
+                        </h2>
+                        <div id="f1" class="accordion-collapse collapse show" data-bs-parent="#faqWeb">
+                            <div class="accordion-body">Jawaban dari pertanyaan pertama ada di sini.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2">Pertanyaan Kedua?</button>
+                        </h2>
+                        <div id="f2" class="accordion-collapse collapse" data-bs-parent="#faqWeb">
+                            <div class="accordion-body">Jawaban dari pertanyaan kedua ada di sini.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3">Pertanyaan Ketiga?</button>
+                        </h2>
+                        <div id="f3" class="accordion-collapse collapse" data-bs-parent="#faqWeb">
+                            <div class="accordion-body">Jawaban dari pertanyaan ketiga ada di sini.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded-3 shadow-lg" alt="Team">
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container text-center">
+            <div data-aos="zoom-in">
+                <h4 class="fw-bold mb-4">Hubungi Kami</h4>
+                <div class="mb-4">
+                    <a href="mailto:info@website.com" class="btn btn-warning me-2 fw-bold btn-animasi"><i class="fas fa-envelope me-2"></i>Kirim Email</a>
+                    <a href="#" class="btn btn-success fw-bold btn-animasi"><i class="fab fa-whatsapp me-2"></i>Chat WhatsApp</a>
+                </div>
+                <div class="socials fs-3 mb-4">
+                    <p class="fs-6 mb-2 text-secondary">Ikuti Kami:</p>
+                    <a href="#" class="text-white mx-3"><i class="fab fa-instagram soc-hover"></i></a>
+                    <a href="#" class="text-white mx-3"><i class="fab fa-youtube soc-hover"></i></a>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <p class="small text-secondary">&copy; 2026 M Syafi'u Najhan. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Inisialisasi Animasi Scroll
+        AOS.init({ once: true });
+
+        // Inisialisasi Popover
+        const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+        const popoverList = [...popoverTriggerList].map(el => new bootstrap.Popover(el))
+    </script>
+</body>
+</html>
